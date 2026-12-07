@@ -1,5 +1,5 @@
 main {max-width: 48rem; margin: 2rem auto; padding: 1rem;}
-.image-preview img {width:160px; height:200px; border:20px solid; border-color:skyblue lightpink lightgreen papayawhip; margin-bottom:1rem;}
+.image-preview img {width:160px; height:200px; border:30px solid; border-color:skyblue lightpink lightgreen #ffefd5; margin-bottom:1rem;}
 p > span {color:red;}
 #header span {color:pink;}
 span {color:green;}
