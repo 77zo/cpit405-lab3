@@ -1,0 +1,8 @@
+main {max-width: 48rem; margin: 2rem auto; padding: 1rem;}
+.image-preview img {width:160px; height:200px; border:20px solid; border-color:skyblue lightpink lightgreen papayawhip; margin-bottom:1rem;}
+p > span {color:red;}
+#header span {color:pink;}
+span {color:green;}
+#header *:last-child {color:orange;}
+#header span:first-child:hover {color:blue;}
+table {border-collapse:collapse;} th,td {border:1px solid #888;padding:.5rem;} caption {text-align:left;font-weight:bold;}
